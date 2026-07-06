@@ -47,17 +47,6 @@ See full schema notes: [`docs/schema-design.md`](docs/schema-design.md)
 - Found best-selling products by quantity and revenue
 - Built a running total of daily revenue
 
-## 🖼️ Screenshots
-
-### Top Spending Customers
-![Top Spenders](screenshots/top_spenders.png)
-
-### Customer Ranking by Spend
-![Customer Ranking](screenshots/customer_ranking.png)
-
-### Running Revenue Total
-![Running Total](screenshots/running_revenue_total.png)
-
 ## 🚀 How to Run This Project
 ```bash
 # Clone the repo
